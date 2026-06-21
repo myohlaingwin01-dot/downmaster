@@ -1,0 +1,6 @@
+{
+  "name": "TikTok Video Downloader",
+  "description": "Download TikTok videos without watermarks in high quality. Features batch link processing, audio extraction (MP3), automatic resolution detection, and seamless one-click safe downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
